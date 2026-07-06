@@ -1,0 +1,9 @@
+GYM PROGRESS PRO - PWA COMPLETO V8
+
+Mudança:
+- Cronômetro fixo com opção de 0:30, 1:00, 1:30 e 2:00
+- Botões de iniciar, pausar e resetar no cronômetro fixo
+- Mantém dashboard, metas, fotos, calendário editável e histórico completo
+
+Suba os arquivos soltos:
+index.html, manifest.json, service-worker.js, icon-192.png, icon-512.png
